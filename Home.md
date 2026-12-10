@@ -7,13 +7,21 @@ The version of War that we implemented for our design slightly differs from the 
 2. Ace: In our game, Aces are low. This is because we encoded them as low and did not see the need to change that.
 3. Score: To simulate cards being collected, Player 1 and Player 2 each have scores, which represent how many cards they have collected: i.e if a player wins a normal round their score goes up by two, or if they win War they get 6 points.
 
-Design: Our design was implemented using 
+Design: 
+ Our design was implemented two parts: The game logic and the display
+
+Game Logic: The game logic is contained in War_FSM. The FSM contains ### states that drive gameplay from when the deck in first created and shuffled to the end of the game, where the winner is determined
+Display: The top module of the game is contained in vga_driver_to_buf: It contains code for rendering the the cards, and 
+Other:  A seven segment display module is used to show the score and winner on the seven segment display. A debouncer module is used to fix key inputs that drive gameplay.
 
 
 
-Citations: 
-1. The lsfr was taken from drpeterjamieson.com from the ECE 287 exercises (Insert Link)
-2. Google Gemimi was used to help throughout the project
+
+## Citations: 
+
+## 1. The lsfr was taken from drpeterjamieson.com from the ECE 287 exercises (Insert Link)
+2. vga_driver_frame_to_buf was provided by Dr. Peter Jameison at Miami University and modified to display the game on the fpga.
+## 2. Google Gemimi was used to help throughout the project
 
 
 
