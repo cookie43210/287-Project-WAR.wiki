@@ -1,14 +1,7 @@
-Introduction
+###Introduction
 This project is a condensed version of the popular card game "War". War is a two player card game that uses a standard 52 card deck. The deck is shuffled and then distributed evenly to two players. In each round, both players draw their card face up. The player that plays the card with the higher rank (Ace high) wins the round. In the event that both players play a card with the same rank, War is triggered. During War, each player draws 3 cards, with their third card being drawn face up. Whoever's third card is the higher rank wins all played cards. If another tie happens, War takes place repeatedly until the tie is broken. The game is played until one player has won all the cards.
 
 
-
-Design: 
- Our design was implemented two parts: The game logic and the display
-
-Game Logic: The game logic is contained in War_FSM. The FSM contains ### states that drive gameplay from when the deck in first created and shuffled to the end of the game, where the winner is determined
-Display: The top module of the game is contained in vga_driver_to_buf: It contains code for rendering the the cards, and 
-Other:  A seven segment display module is used to show the score and winner on the seven segment display. A debouncer module is used to fix key inputs that drive gameplay.
 
 
 
