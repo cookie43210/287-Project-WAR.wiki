@@ -2,5 +2,5 @@ Welcome to the 287-Project-WAR wiki!
 
 
 
-Full Game Play Through:
+Full Game Demo:
 https://youtube.com/shorts/bKOwuXoV8NA?feature=share
