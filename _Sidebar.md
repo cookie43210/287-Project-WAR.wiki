@@ -1,4 +1,4 @@
-- [Home](READ_ME.md)  
+- [Home](README.md)  
 - [Introduction](Introduction.md)  
 - [Design Overview](Design_Overview].md)  
 - [How to Play](How_to_Play.md) 
