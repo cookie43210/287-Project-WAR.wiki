@@ -1,5 +1,5 @@
 
-1. The lfsr was taken from drpeterjamieson.com from the ECE 287 exercises 
+1. The lfsr was taken from drpeterjamieson.com from the ECE 287 exercises:
 (https://www.drpeterjamieson.com/TEACHING/ece287_random_number/view.php?f=ex1_lfsr/design.sv)
 
 2. vga_driver_frame_to_buf was provided by Dr. Peter Jamieson at Miami University and modified to display the game on the FPGA.
