@@ -12,6 +12,6 @@ Our design was implemented with two main parts: The game logic and the display
 The game logic is contained in War_FSM. The FSM contains ### states that drive gameplay from when the deck in first created and shuffled to the end of the game, where the winner is determined
 ### Display 
 The top module of the game is contained in vga_driver_to_buf: It contains code for rendering the the cards, and 
-#### Other
+### Other
 A seven segment display module is used to show the score and winner on the seven segment display. A debouncer module is used to fix key inputs that drive gameplay. Modules, vga_driver, vga_frame_buf... etc were provided for us for the VGA but were not edited
 
